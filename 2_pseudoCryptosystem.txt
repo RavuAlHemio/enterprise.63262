@@ -2,3 +2,4 @@ A pseudo-cryptosystem to integrate with X.509. OIDs to be used as identifiers in
 
 1.3.6.1.4.1.63262.2.1 ohosekPseudoCryptoSigAlg
 1.3.6.1.4.1.63262.2.2 ohosekIndigestionDigestAlg
+1.3.6.1.4.1.63262.2.3 ohosekIndigestionWithRsaPkcs1V15SigAlg
